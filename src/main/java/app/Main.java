@@ -331,7 +331,7 @@ public class Main {
 
         } catch (IllegalArgumentException e) {
 
-            System.out.println("Aplicar rendimento -10%? false (" + e.getMessage() + ")");
+            System.out.println("Aplicar rend imento -10%? false (" + e.getMessage() + ")");
 
         } finally {
 

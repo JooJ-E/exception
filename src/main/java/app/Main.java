@@ -331,11 +331,11 @@ public class Main {
 
         } catch (IllegalArgumentException e) {
 
-            System.out.println("Aplicar rend imento -10%? false (" + e.getMessage() + ")");
+            System.out.println("Aplicar rendimento -10%? false (" + e.getMessage() + ")");
 
         } finally {
 
-        System.out.println("Fim da tentativa de transferência.");
+        System.out.println("Fim da tentativa de rendimento.");
 
         // Fim do try/catch/finally.
     }
